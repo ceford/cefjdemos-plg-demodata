@@ -1,0 +1,647 @@
+[
+{
+    "title":"Data",
+    "category":"",
+    "name":"demo-date-pl-pl",
+    "label":"Data",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"calendar",
+    "description":"<p>Uniwersalne pole daty do użycia w formularzach podrzędnych.</p>",
+    "note":"",
+    "state":1,
+    "language":"pl-PL",
+    "only_use_in_subform":"1",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":""
+},
+{
+    "title":"W3W",
+    "category":"",
+    "name":"w3w-pl-pl",
+    "label":"W3W",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"text",
+    "description":"<p>Lokalizacja obiektu według What Three Words.</p>",
+    "note":"",
+    "state":1,
+    "language":"pl-PL",
+    "only_use_in_subform":"1",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":""
+},
+{
+    "title":"Ocena",
+    "category":"",
+    "name":"rating-pl-pl",
+    "label":"Ocena",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"integer",
+    "description":"<p>Ocena obiektu w skali od 0 do 5.</p>",
+    "note":"",
+    "state":1,
+    "language":"pl-PL",
+    "only_use_in_subform":"1",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "first":"0",
+        "last":"5",
+        "step":"1"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":""
+},
+{
+    "title":"Pole formularza podrzędnego: lokalizacje",
+    "category":"",
+    "name":"subform-field-locations-pl-pl",
+    "label":"Pole formularza podrzędnego: lokalizacje",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"subform",
+    "description":"Pole do zapisywania danych z różnych lokalizacji.",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "hint":"","class":"",
+        "label_class":"",
+        "show_on":"",
+        "showon":"",
+        "render_class":"",
+        "value_render_class":"",
+        "showlabel":"1",
+        "label_render_class":"",
+        "display":"2",
+        "prefix":"",
+        "suffix":"",
+        "layout":"",
+        "display_readonly":"2",
+        "searchindex":"0",
+        "form_layout":""
+    },
+    "fieldparams":{
+        "repeat":"1",
+        "max_rows":"",
+        "options":{
+            "option0":{"customfield":"Data","render_values":"1"},
+            "option1":{"customfield":"W3W","render_values":"1"},
+            "option2":{"customfield":"Ocena","render_values":"1"}
+        }
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Przyroda"
+},
+{
+    "title":"Rok wpisania",
+    "category":"heritage-pl-pl",
+    "name":"year-of-inscription-pl-pl",
+    "label":"Year Inscribed",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"integer",
+    "description":"<p>Rok wpisania obiektu na listę UNESCO.</p>",
+    "note":"",
+    "state":1,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "multiple":"",
+        "first":"1972",
+        "last":"2026",
+        "step":"1"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Dane obiektu"
+},
+{
+    "title":"Lokalizacja",
+    "category":"heritage-pl-pl",
+    "name":"location-pl-pl",
+    "label":"Lokalizacja",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"text",
+    "description":"<p>Szerokość i długość geograficzna obiektu.</p>",
+    "note":"",
+    "state":1,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Dane obiektu"
+},
+{
+    "title":"Audio: przykładowa ścieżka",
+    "category":"demonstrations-pl-pl",
+    "name":"audio-pl-pl",
+    "label":"Audio: przykładowa ścieżka",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"audio",
+    "description":"<p>Opis audio.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"local-files:/demodata/heritage",
+        "types":"audios",
+        "css_class":""
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"Kalendarz: data wykonania fotografii",
+    "category":"demonstrations-pl-pl",
+    "name":"calendar-pl-pl",
+    "label":"Kalendarz: data wykonania fotografii",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"calendar",
+    "description":"<p>Data wykonania fotografii może być ważna w przypadku elementów sezonowych.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"Pola wyboru: rozmnażanie",
+    "category":"demonstrations-pl-pl",
+    "name":"checkboxes-pl-pl",
+    "label":"Pola wyboru: rozmnażanie",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"checkboxes",
+    "description":"<p>Wybierz jedną lub więcej pozycji z zestawu pól wyboru.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "options":{
+            "options0":{"name":"Nasiono","value":"1"},
+            "options1":{"name":"Sadzonka","value":"2"},
+            "options2":{"name":"Cebula","value":"3"}
+        }
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Kwiaty"
+},
+{
+    "title":"Kolor: kolor kwiatu",
+    "category":"demonstrations-pl-pl",
+    "name":"color-pl-pl",
+    "label":"Colour: Flower",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"color",
+    "description":"<p>Select a colour with a widget.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "colour":"4e3ac2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Kwiaty"
+},
+{
+    "title":"Dokument: pobieranie",
+    "category":"demonstrations-pl-pl",
+    "name":"document-pl-pl",
+    "label":"Dokument: pobieranie",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"document",
+    "description":"<p>Wybierz dokument.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"local-files:\/",
+        "preview":"",
+        "css_class":"",
+        "types":"documents"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"Edytor: uprawa",
+    "category":"demonstrations-pl-pl",
+    "name":"editor-pl-pl",
+    "label":"Edytor: uprawa",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"editor",
+    "description":"<p>Pole na uwagi dotyczące uprawy.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "cultivation-pl-pl":"Dzwonki najlepiej rosną w półcieniu, w wilgotnej, dobrze przepuszczalnej glebie bogatej w materię organiczną."
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"Liczba całkowita: mrozoodporność RHS",
+    "category":"demonstrations-pl-pl",
+    "name":"integer-pl-pl",
+    "label":"Liczba całkowita: mrozoodporność RHS",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"integer",
+    "description":"<p>Liczba z zakresu 1–7 określająca wartość mrozoodporności tego kwiatu według Królewskiego Towarzystwa Ogrodniczego.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "multiple":"",
+        "first":"1",
+        "last":"7",
+        "step":"1"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Kwiaty"
+},
+{
+    "title":"Lista: występowanie",
+    "category":"demonstrations-pl-pl",
+    "name":"list-items-pl-pl",
+    "label":"Lista: występowanie",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"list",
+    "description":"<p>Select one or more from a number of list items.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "options":{
+            "options0":{"name":"Afryka","value":"1"},
+            "options1":{"name":"Azja","value":"2"},
+            "options2":{"name":"Europa","value":"3"}
+        }
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"Lista obrazów: kolory kwiatów",
+    "category":"demonstrations-pl-pl",
+    "name":"images-list-pl-pl",
+    "label":"Lista obrazów: kolory kwiatów",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"imagelist",
+    "description":"<p>Dodaj jeden lub więcej obrazów do listy.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"demodata/heritage",
+        "multiple":"1",
+        "image_class":"me-2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"Media: typowe występowanie",
+    "category":"demonstrations-pl-pl",
+    "name":"media-pl-pl",
+    "label":"Media: typowe występowanie",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"media",
+    "description":"<p>Wybierz element z folderu multimediów.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"local-images:/demodata/heritage",
+        "image_class":"ms-2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"Notatka: dodatkowe informacje",
+    "category":"demonstrations-pl-pl",
+    "name":"note-pl-pl",
+    "label":"Notatka: dodatkowe informacje",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"note",
+    "description":"<p>Utwórz informacje dla użytkowników zaplecza lub witryny.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1",
+        "display_frontend":"1"
+    },
+    "fieldparams":{
+        "label":"Informacje prawne",
+        "description":"W niektórych jurysdykcjach zrywanie dzwonków może być przestępstwem!",
+        "class":"alert alert-info m-2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"Liczba: masa nasiona",
+    "category":"demonstrations-pl-pl",
+    "name":"number-pl-pl",
+    "label":"Liczba: masa nasiona",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"number",
+    "description":"<p>Podaj średnią masę nasiona.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "currency":"1",
+        "symbol":" milligrams",
+        "position":"1",
+        "decimals":"2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"Przyciski radiowe: cykl życiowy",
+    "category":"demonstrations-pl-pl",
+    "name":"radio-pl-pl",
+    "label":"Przyciski radiowe: cykl życiowy",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"radio",
+    "description":"<p>Wybierz rodzaj cyklu życiowego.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "options":{
+            "options0":{"name":"- Wybierz -","value":""},
+            "options1":{"name":"Jednoroczna","value":"annual"},
+            "options2":{"name":"Dwuletnia","value":"biennial"},
+            "options3":{"name":"Wieloletnia","value":"perennial"}
+        }
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"SQL: naturalne występowanie",
+    "category":"demonstrations-pl-pl",
+    "name":"sql-pl-pl",
+    "label":"SQL: naturalne występowanie",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"sql",
+    "description":"<p>Wybierz jeden lub więcej kontynentów, na których gatunek występuje naturalnie.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "query":"SELECT a.alias AS value, a.title AS text \r\nFROM `lje7b_categories` AS `a` \r\nLEFT JOIN `lje7b_languages` AS `l` ON `l`.`lang_code` = `a`.`language` \r\nWHERE `a`.`path` \r\nLIKE 'heritage-%\/%' AND `l`.`lang_code` = 'pl-PL' \r\nORDER BY a.lft; ","header":"- Select Continent -","multiple":1
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"Tekst: nazwa łacińska",
+    "category":"demonstrations-pl-pl",
+    "name":"text-pl-pl",
+    "label":"Tekst: nazwa naukowa",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"text",
+    "description":"<p>Naukowa nazwa tego okazu.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Przyroda"
+},
+{
+    "title":"Pole tekstowe: klasyfikacja",
+    "category":"demonstrations-pl-pl",
+    "name":"textarea-pl-pl",
+    "label":"Pole tekstowe: klasyfikacja",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"textarea",
+    "description":"<p>Opis klasyfikacji naukowej okazu..</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "rows":"3",
+        "cols":"128"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"URL: dodatkowe informacje",
+    "category":"demonstrations-pl-pl",
+    "name":"url-pl-pl",
+    "label":"URL: dodatkowe informacje",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"url",
+    "description":"<p>Podaj adres URL zawierający dodatkowe informacje.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"Użytkownik: zgłaszający",
+    "category":"demonstrations-pl-pl",
+    "name":"user-pl-pl",
+    "label":"Użytkownik: zgłaszający",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"user",
+    "description":"<p>Informacje o osobie zgłaszającej ten artykuł.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"Lista grup użytkowników: nadzorujący",
+    "category":"demonstrations-pl-pl",
+    "name":"usergrouplist-pl-pl",
+    "label":"Lista grup użytkowników: nadzorujący",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"usergrouplist",
+    "description":"<p>Informacje o grupach użytkowników.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "multiple":"1"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+},
+{
+    "title":"Wideo: przykładowy klip",
+    "category":"demonstrations-pl-pl",
+    "name":"video-pl-pl",
+    "label":"Wideo: przykładowy klip",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"video",
+    "description":"<p>Przykładowy klip wideo.</p>",
+    "note":"",
+    "state":0,
+    "language":"pl-PL",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"local-files:/demodata/heritage",
+        "types":"videos",
+        "video_poster":"1",
+        "css_class":""
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Demonstracje"
+}]

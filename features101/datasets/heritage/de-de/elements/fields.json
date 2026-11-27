@@ -583,7 +583,7 @@
     "default_value":"",
     "context":"com_content.article",
     "type":"user",
-    "description":"<p>Informationen zum Autor/Berichterstatter dieses Artikels.</p>",
+    "description":"<p>Informationen zum Autor/Berichterstatter dieses Beiträge.</p>",
     "note":"",
     "state":0,
     "language":"de-DE",

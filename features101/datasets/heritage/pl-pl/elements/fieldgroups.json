@@ -1,0 +1,31 @@
+[{
+    "title":"Dane obiektu",
+    "description":"<p>To grupa pól zawierających dane obiektu dziedzictwa.</p>",
+    "context":"com_content.article",
+    "state":1,
+    "id":0,
+    "language":"pl-PL"
+},{
+    "title":"Demonstracje",
+    "description":"<p>To grupa pól używanych do zaprezentowania każdego typu pola.</p>",
+    "context":"com_content.article",
+    "state":1,
+    "id":0,
+    "language":"pl-PL"
+},
+{
+    "title":"Przyroda",
+    "description":"<p>Grupa dotycząca aspektów przyrody odnoszących się do wszystkich zwierząt i roślin.</p>",
+    "context":"com_content.article",
+    "state":1,
+    "id":0,
+    "language":"pl-PL"
+},
+{
+    "title":"Kwiaty",
+    "description":"<p>Pola dotyczące wyłącznie roślin kwitnących.</p>",
+    "context":"com_content.article",
+    "state":1,
+    "id":0,
+    "language":"pl-PL"
+}]

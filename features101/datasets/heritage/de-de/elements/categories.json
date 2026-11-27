@@ -16,7 +16,7 @@
     "path":"newsletter-de-de",
     "extension":"com_content",
     "language":"de-DE",
-    "description":"<p>Eine Kategorie für Newsletter-Artikel.</p>",
+    "description":"<p>Eine Kategorie für Newsletter-Beitrag.</p>",
     "workflow_title":"Newsletter Workflow",
     "params": {
         "category_layout":"",
@@ -113,7 +113,7 @@
     "path":"demonstrations-de-de",
     "extension":"com_content",
     "language":"de-DE",
-    "description":"<p>Artikel zur Demonstration von Joomla-Funktionen.</p>"
+    "description":"<p>Beitrag zur Demonstration von Joomla-Funktionen.</p>"
 },
 {
     "title":"Joomla-Nachrichten",

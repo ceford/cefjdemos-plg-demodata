@@ -295,7 +295,7 @@
     }
 },
 {
-    "title"     : "Archivierte Artikel",
+    "title"     : "Archivierte Beitrag",
     "ordering"  : 1,
     "position"  : "sidebar-left",
     "module"    : "mod_articles",

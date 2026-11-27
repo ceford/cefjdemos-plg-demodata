@@ -219,7 +219,7 @@
 },
 {
     "menutype":"heritage-sites-de-de",
-    "title":"Archivierte Artikel",
+    "title":"Archivierte Beitrag",
     "alias":"archived-articles-de-de",
     "component":"com_content",
     "link":"index.php?option=com_content&view=archive",

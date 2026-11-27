@@ -1,0 +1,206 @@
+[{
+    "title":"Blog",
+    "alias":"blog-pl-pl",
+    "level":1,
+    "path":"blog",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Kategoria przeznaczona na wpisy blogowe używane w ramach procesu pracy.</p>",
+    "params": {
+    }
+},
+{
+    "title":"Biuletyn",
+    "alias":"newsletter-pl-pl",
+    "level":1,
+    "path":"newsletter-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Kategoria przeznaczona na artykuły biuletynu.</p>",
+    "workflow_title":"Newsletter Workflow",
+    "params": {
+        "category_layout":"",
+        "image":"",
+        "image_alt":"",
+        "workflow_id":""
+    }
+},
+{
+    "title":"O UNESCO",
+    "alias":"about-unesco-pl-pl",
+    "level":1,
+    "path":"about-unesco-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Ogólne informacje o obiektach światowego dziedzictwa UNESCO.</p>",
+    "params": {
+        "image": "images/demodata/heritage/world-heritage-sites-crop.jpg#joomlaImage://local-images/demodata/heritage/world-heritage-sites-crop.jpg?width=1440&height=333",
+        "imag_alt": "Fragment mapy świata przedstawiający wybrane obiekty światowego dziedzictwa."
+    }
+},
+{
+    "title":"Obiekty światowego dziedzictwa",
+    "alias":"heritage-pl-pl",
+    "level":1,
+    "path":"heritage-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Kategoria nadrzędna dla podkategorii obiektów światowego dziedzictwa UNESCO.</p>",
+    "params": {
+        "image": "images/demodata/heritage/world-heritage-sites-crop.jpg#joomlaImage://local-images/demodata/heritage/world-heritage-sites-crop.jpg?width=1440&height=333",
+        "imag_alt": "Fragment mapy świata przedstawiający wybrane obiekty światowego dziedzictwa."
+    }
+},
+{
+    "title":"Afryka",
+    "alias":"africa-pl-pl",
+    "parent_alias":"heritage-pl-pl",
+    "level":2,
+    "path":"heritage/africa-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Lista obiektów światowego dziedzictwa UNESCO w Afryce.</p>",
+    "params": {
+        "image": "images/demodata/heritage/serengeti-crop.jpg#joomlaImage://local-images/demodata/heritage/serengeti-crop.jpg?width=1440&height=333",
+        "imag_alt": "Obraz wygenerowany przez sztuczną inteligencję, przedstawiający zwierzęta przemierzające Serengeti"
+    }
+},
+{
+    "title":"Americas",
+    "alias":"americas-pl-pl",
+    "parent_alias":"heritage-pl-pl",
+    "level":2,
+    "path":"heritage/americas-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Lista obiektów światowego dziedzictwa UNESCO w obu Amerykach.</p>"
+},
+{
+    "title":"Azja",
+    "alias":"asia-pl-pl",
+    "parent_alias":"heritage-pl-pl",
+    "level":2,
+    "path":"heritage/asia-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Lista obiektów światowego dziedzictwa UNESCO w Azji.</p>"
+},
+{
+    "title":"Europa",
+    "alias":"europe-pl-pl",
+    "parent_alias":"heritage-pl-pl",
+    "level":2,
+    "path":"heritage/europe-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Lista obiektów światowego dziedzictwa UNESCO w Europie.</p>"
+},
+{
+    "title":"Oceania",
+    "alias":"oceania-pl-pl",
+    "parent_alias":"heritage-pl-pl",
+    "level":2,
+    "path":"heritage/oceania-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Lista obiektów światowego dziedzictwa UNESCO w Oceanii.</p>"
+},
+{
+    "title":"Demonstracje",
+    "alias":"demonstrations-pl-pl",
+    "parent_alias":"",
+    "level":1,
+    "path":"demonstrations-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Artykuły utworzone w celu zaprezentowania funkcji Joomla.</p>"
+},
+{
+    "title":"Wiadomości Joomla",
+    "alias":"joomla-news-pl-pl",
+    "parent_alias":"",
+    "level":1,
+    "path":"joomla-news-pl-pl",
+    "extension":"com_newsfeeds",
+    "language":"pl-PL",
+    "description":"<p>Kategoria przeznaczona na wiele kanałów informacyjnych Joomla.</p>"
+},
+{
+    "title":"Demo Staff",
+    "alias":"demo-staff-pl-pl",
+    "level":1,
+    "path":"demo-staff",
+    "extension":"com_contact",
+    "language":"pl-PL",
+    "description":"<p>Kategoria nadrzędna kontaktów demonstracyjnych — pracownicy.</p>"
+},
+{
+    "title":"Demo Shop",
+    "alias":"demo-shop-pl-pl",
+    "parent_alias":"demo-staff",
+    "level":2,
+    "path":"demo-staff/demo-shop",
+    "extension":"com_contact",
+    "language":"pl-PL",
+    "description":"<p>Kategoria podrzędna kontaktów demonstracyjnych — pracownicy sklepu.</p>"
+},
+{
+    "title":"Demo Apiary",
+    "alias":"demo-apiary-pl-pl",
+    "parent_alias":"demo-staff",
+    "level":2,
+    "path":"demo-staff/demo-apiary",
+    "extension":"com_contact",
+    "language":"pl-PL",
+    "description":"<p>Kategoria podrzędna kontaktów demonstracyjnych — pracownicy Apiary.</p>"
+},
+{
+    "title":"Przyroda",
+    "alias":"nature-pl-pl",
+    "level":1,
+    "path":"nature-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Parent category for articles about the living world.</p>"
+},
+{
+    "title":"Birds",
+    "alias":"nature-birds-pl-pl",
+    "parent_alias":"nature-pl-pl",
+    "level":2,
+    "path":"nature-pl-pl/nature-birds-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Category for articles about birds.</p>"
+},
+{
+    "title":"Kwiaty",
+    "alias":"nature-flowers-pl-pl",
+    "parent_alias":"nature-pl-pl",
+    "level":2,
+    "path":"nature-pl-pl/nature-flowers-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Category for articles about flowers.</p>"
+},
+{
+    "title":"Mammals",
+    "alias":"nature-mammals-pl-pl",
+    "parent_alias":"nature-pl-pl",
+    "level":2,
+    "path":"nature-pl-pl/nature-mammals-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Category for articles about mammals.</p>"
+},
+{
+    "title":"Trees",
+    "alias":"nature-trees-pl-pl",
+    "parent_alias":"nature-pl-pl",
+    "level":2,
+    "path":"nature-pl-pl/nature-trees-pl-pl",
+    "extension":"com_content",
+    "language":"pl-PL",
+    "description":"<p>Category for articles about trees.</p>"
+}
+]

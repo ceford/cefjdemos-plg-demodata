@@ -1,0 +1,66 @@
+[
+{
+    "title":"Angielskie tagi",
+    "alias":"tags-pl-pl",
+    "description":"<p>Kategoria nadrzędna dla angielskich tagów używanych w modułach.</p>",
+    "parent_alias":"",
+    "language":"pl-PL",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-secondary-subtle border border-secondary"
+    }
+},
+{
+    "title":"Obiekt kulturowy",
+    "alias":"cultural-site-pl-pl",
+    "description":"<p>Obiekty sklasyfikowane jako wartościowe ze względu na swoją kulturę.</p>",
+    "parent_alias":"tags-pl-pl",
+    "language":"pl-PL",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-warning-subtle border border-warning"
+    }
+},
+{
+    "title":"Obiekt przyrodniczy",
+    "alias":"natural-site-pl-pl",
+    "description":"<p>Obiekty sklasyfikowane jako wartościowe ze względu na swoją przyrodę.</p>",
+    "parent_alias":"tags-pl-pl",
+    "language":"pl-PL",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-success-subtle border border-success"
+    }
+},
+{
+    "title":"Obiekt wulkaniczny",
+    "alias":"volcanic-site-pl-pl",
+    "description":"<p>Obiekty związane z obecną lub przeszłą aktywnością wulkaniczną.</p>",
+    "parent_alias":"tags-pl-pl",
+    "language":"pl-PL",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-danger-subtle border border-danger"
+    }
+},
+{
+    "title":"Dzika przyroda",
+    "alias":"wildlife-site-pl-pl",
+    "description":"<p>Obiekty wyróżniające się występującą na ich terenie fauną.</p>",
+    "parent_alias":"tags-pl-pl",
+    "language":"pl-PL",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-info-subtle border border-info"
+    }
+}]
