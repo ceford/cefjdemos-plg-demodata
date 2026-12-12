@@ -1,0 +1,18 @@
+[{
+    "id":"0",
+    "title":"Památky světového dědictví",
+    "description":"Nabídka památek světového dědictví",
+    "menutype":"heritage-sites-cs-cz"
+},
+{
+    "id":"0",
+    "title":"Ukázky",
+    "description":"Nabídka různých ukázek Joomly",
+    "menutype":"demonstrations-cs-cz"
+},
+{
+    "id":"0",
+    "title":"Strom nabídky",
+    "description":"Ukázka trvale otevřeného stromu nabídky",
+    "menutype":"menu-tree-cs-cz"
+}]

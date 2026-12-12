@@ -1,0 +1,66 @@
+[
+{
+    "title":"Anglické štítky",
+    "alias":"tags-cs-cz",
+    "description":"<p>Nadřazená položka pro anglické štítky používané v modulech.</p>",
+    "parent_alias":"",
+    "language":"cs-CZ",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-secondary-subtle border border-secondary"
+    }
+},
+{
+    "title":"Kulturní památka",
+    "alias":"cultural-site-cs-cz",
+    "description":"<p>Památky klasifikované jako kulturně významné.</p>",
+    "parent_alias":"tags-cs-cz",
+    "language":"cs-CZ",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-warning-subtle border border-warning"
+    }
+},
+{
+    "title":"Přírodní památka",
+    "alias":"natural-site-cs-cz",
+    "description":"<p>Památky klasifikované jako významné z hlediska přírody.</p>",
+    "parent_alias":"tags-cs-cz",
+    "language":"cs-CZ",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-success-subtle border border-success"
+    }
+},
+{
+    "title":"Sopečná památka",
+    "alias":"volcanic-site-cs-cz",
+    "description":"<p>Památky související se současnou nebo minulou sopečnou činností.</p>",
+    "parent_alias":"tags-cs-cz",
+    "language":"cs-CZ",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-danger-subtle border border-danger"
+    }
+},
+{
+    "title":"Divoká příroda",
+    "alias":"wildlife-site-cs-cz",
+    "description":"<p>Památky známé svou faunou.</p>",
+    "parent_alias":"tags-cs-cz",
+    "language":"cs-CZ",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-info-subtle border border-info"
+    }
+}]

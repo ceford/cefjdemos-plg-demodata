@@ -1,0 +1,442 @@
+[
+{
+    "state":1,
+    "title":"Říjen: Voda se mění v krev",
+    "alias":"newsletter-water-turns-to-blood-cs-cz",
+    "category_alias":"newsletter-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"october-water-turns-to-blood.html",
+    "metadesc":"Popis první z deseti ran, které postihly starověký Egypt za Mojžíšovy doby.",
+    "created_by_name":"Arthur",
+    "created_by_alias":"Aaron",
+    "workflow":"Newsletter Workflow",
+    "stage":"Publish"
+},
+{
+    "state":1,
+    "title":"Listopad: Žáby",
+    "alias":"newsletter-frogs-cs-cz",
+    "category_alias":"newsletter-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"november-frogs.html",
+    "metadesc":"Popis druhé z deseti ran, které postihly starověký Egypt za Mojžíšovy doby.",
+    "created_by_name":"Arthur",
+    "created_by_alias":"Aaron",
+    "workflow":"Newsletter Workflow",
+    "stage":"Publish"
+},
+{
+    "state":0,
+    "title":"Prosinec: Komáři nebo vši",
+    "alias":"newsletter-gnats-or-lice-cs-cz",
+    "category_alias":"newsletter-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"december-gnats-or-lice.html",
+    "metadesc":"Popis třetí z deseti ran, které postihly starověký Egypt za Mojžíšovy doby.",
+    "created_by_name":"Eddie",
+    "created_by_alias":"Miriam",
+    "workflow":"Newsletter Workflow",
+    "stage":"Draft"
+},
+{
+    "state":1,
+    "title":"Večírek na rozloučenou",
+    "alias":"leaving-party-cs-cz",
+    "category_alias":"demonstrations-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"leaving-party.html",
+    "metadesc":"Několik citátů a fotografií z Johnova večírku na rozloučenou."
+},
+{
+    "state":1,
+    "title":"Statistiky obyvatelstva",
+    "alias":"pop-stats-cs-cz",
+    "category_alias":"demonstrations-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"pop-stats.html",
+    "metadesc":"Stručný popis statistik obyvatelstva podle kontinentů."
+},
+{
+    "state":1,
+    "title":"Poezie o zvoncích",
+    "alias":"bluebell-poetry-cs-cz",
+    "category_alias":"demonstrations-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"bluebell-poetry.html",
+    "hits":"17",
+    "metadesc":"Báseň o zvoncích od Johna Clarea (1793–1864)."
+},
+{
+    "state":1,
+    "title":"Zvonky",
+    "alias":"bluebells-cs-cz",
+    "category_alias":"demonstrations-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"bluebells.html",
+    "hits":"17",
+    "metadesc":"Stručný popis vzhledu, rozšíření a společenské role květů zvonků.",
+    "fields": {
+        "audio-cs-cz":"{\"file\":\"files\/demodata\/heritage\/one-summer.mp3\"}",
+        "calendar-cs-cz":"2024-04-01",
+        "checkboxes-cs-cz":{"0":"1","1":"3"},
+        "color-cs-cz":"#4e3ac2",
+        "document-cs-cz":"{\"file\":\"files\/demodata\/heritage\/lorem-ipsum.txt\"}",
+        "editor-cs-cz":"Zvonky rostou nejlépe v polostínu, ve vlhké, dobře odvodněné půdě bohaté na organické látky.",
+        "integer-cs-cz":"5",
+        "list-items-cs-cz":"3",
+        "images-list-cs-cz":{"0":"bluebell-flower-blue-128.png","1":"bluebell-flower-pink-128.png"},
+        "media-cs-cz":"{\"imagefile\":\"images\/demodata\/heritage\/bluebells-150.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/bluebells-150.jpg?width=150&height=150\",\"alt_text\":\"Woodland scene with carpet of bluebells.\"}",
+        "number-cs-cz":"7.5",
+        "radio-cs-cz":"perennial",
+        "sql-cs-cz":"europe-cs-cz",
+        "subform-field-locations-cs-cz": {
+            "row0": {
+                    "demo-date-cs-cz":"2026-05-12 14:27:17",
+                    "w3w-cs-cz":"///camper.bandaged.slower (Dalkeith Country Park)",
+                    "rating-cs-cz":"5"
+                },
+            "row1": {
+                "demo-date-cs-cz":"2025-06-01 14:27:17",
+                "w3w-cs-cz":"ne///vehicle.cubic.played (Roslin Glen)",
+                "rating-cs-cz":"4"
+            }
+        },
+        "text-cs-cz":"Hyacinthoides non-scripta",
+        "textarea-cs-cz":"Zvonky jsou druh kvetoucích rostlin z rodu Hyacinthoides z čeledi chřestovité.",
+        "url-cs-cz":"https://en.wikipedia.org/wiki/Hyacinthoides_non-scripta",
+        "user-cs-cz":"playwright",
+        "usergrouplist-cs-cz":{"0":"7","1":"5"},
+        "video-cs-cz":"{\"file\":\"files\/demodata\/heritage\/badger-vs-fox-400-silent.mp4\", \"poster\":\"files\/demodata\/heritage\/badger-vs-fox-400.jpg#joomlaImage:\/\/local-files\/demodata\/heritage\/badger-vs-fox-400.jpg?width=400&height=226\"}"
+    },
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/bluebells-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/bluebells-200.jpg?width=200&height=200",
+        "image_intro_alt":"Lesní scenérie s koberci zvonků",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/bluebells-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/bluebells-400.jpg?width=400&height=400",
+        "image_fulltext_alt":"Lesní scenérie s koberci zvonků",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Památky zapsané v roce 1978",
+    "alias":"sites-inscribed-in-1978-cs-cz",
+    "category_alias":"demonstrations-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"sites-table-1978.html"
+},
+{
+    "state":2,
+    "title":"Liverpool – námořní a obchodní město",
+    "alias":"liverpool-cs-cz",
+    "category_alias":"europe-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"liverpool.html",
+    "metadesc":"Oblast doků města Liverpool",
+    "fields": {
+        "location-cs-cz":"N53 24 24 W2 59 40",
+        "year-of-inscription-cs-cz":"2004"
+    },
+    "tags": ["cultural-site-cs-cz"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/liverpool-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/liverpool-200.jpg?width=200&height=123",
+        "image_intro_alt":"Liverpoolské nábřeží a budova Liver Building",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/liverpool-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/liverpool-400.jpg?width=400&height=246",
+        "image_fulltext_alt":"Liverpoolské nábřeží a budova Liver Building",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Sydneyská opera",
+    "alias":"sydney-opera-house-cs-cz",
+    "category_alias":"oceania-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"sydney-opera-house.html",
+    "fields": {
+        "location-cs-cz":"S33 51 24 E151 12 55",
+        "year-of-inscription-cs-cz":"2007"
+    },
+    "tags": ["cultural-site-cs-cz"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/sydney-opera-house-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/sydney-opera-house-200.jpg?width=200&height=150",
+        "image_intro_alt":"Letecký pohled na Sydneyskou operu",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/sydney-opera-house-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/sydney-opera-house-400.jpg?width=400&height=300",
+        "image_fulltext_alt":"Letecký pohled na Sydneyskou operu",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Velký bariérový útes",
+    "alias":"great-barrier-reef-cs-cz",
+    "category_alias":"oceania-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"great-barrier-reef.html",
+    "featured": "1",
+    "metadesc":"Stručný popis pozoruhodné rozmanitosti a krásy lokality na severovýchodním pobřeží Austrálie",
+    "fields": {
+        "location-cs-cz":"S18 17 10 E147 41 60",
+        "year-of-inscription-cs-cz":"1981"
+    },
+    "tags": ["natural-site-cs-cz"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/great-barrier-reef-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/great-barrier-reef-200.jpg?width=200&height=133",
+        "image_intro_alt":"Skupina korálů budujících útes",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/great-barrier-reef-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/great-barrier-reef-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Skupina korálů budujících útes",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Athénská Akropole",
+    "alias":"acropolis-of-athens-cs-cz",
+    "category_alias":"europe-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"acropolis-of-athens.html",
+    "metadesc":"Přehled univerzálních symbolů klasického ducha a civilizace.",
+    "fields": {
+        "location-cs-cz":" N37 58 15.132 E23 43 34.248 ",
+        "year-of-inscription-cs-cz":"1987"
+    },
+    "tags": ["cultural-site-cs-cz"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/acropolis-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/acropolis-200.jpg?width=200&height=133",
+        "image_intro_alt":"Ruiny původně vystavěné na dominantním plochém vrcholu kopce",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/acropolis-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/acropolis-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Ruiny původně vystavěné na dominantním plochém vrcholu kopce",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Tádž Mahal",
+    "alias":"taj-mahal-cs-cz",
+    "category_alias":"asia-cs-cz",
+    "language":"cs-CZ",
+    "featured": "1",
+    "text_source":"taj-mahal.html",
+    "metadesc":"Obrovské mauzoleum z bílého mramoru...",
+    "fields": {
+        "location-cs-cz":"N27 10 27.012 E78 2 31.992",
+        "year-of-inscription-cs-cz":"1983"
+    },
+    "tags": ["cultural-site-cs-cz"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/taj-mahal-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/taj-mahal-200.jpg?width=200&height=200",
+        "image_intro_alt":"Působivý přístup k honosnému paláci",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/taj-mahal-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/taj-mahal-400.jpg?width=400&height=400",
+        "image_fulltext_alt":"Působivý přístup k honosnému paláci",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Velká čínská zeď",
+    "alias":"great-wall-of-china-cs-cz",
+    "category_alias":"asia-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"great-wall-of-china.html",
+    "metadesc":"Úvod do obrovské obranné vojenské stavby.",
+    "fields": {
+        "location-cs-cz":"",
+        "year-of-inscription-cs-cz":"1987"
+    },
+    "tags": ["cultural-site-cs-cz"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/great-wall-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/great-wall-200.jpg?width=200&height=279",
+        "image_intro_alt":"Část Velké zdi postavená z kamene v kopcovité krajině",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/great-wall-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/great-wall-400.jpg?width=400&height=558",
+        "image_fulltext_alt":"Část Velké zdi postavená z kamene v kopcovité krajině",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Galapágy",
+    "alias":"galapagos-islands-cs-cz",
+    "category_alias":"americas-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"galapagos-islands.html",
+    "metadesc":"Těchto 19 ostrovů a okolní mořská rezervace byly označeny za jedinečné <em>živé muzeum a výkladní skříň evoluce</em>.",
+    "fields": {
+        "location-cs-cz":"N0 41 23.496 W90 30 4.748",
+        "year-of-inscription-cs-cz":"2001"
+    },
+    "tags": ["natural-site-cs-cz", "volcanic-site-cs-cz", "wildlife-site-cs-cz"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/galapagos-2-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/galapagos-2-200.jpg?width=200&height=133",
+        "image_intro_alt":"Obří želvy jedinečné pro Galapágy",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/galapagos-2-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/galapagos-2-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Obří želvy jedinečné pro Galapágy",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Machu Picchu",
+    "alias":"machu-picchu-cs-cz",
+    "category_alias":"americas-cs-cz",
+    "language":"cs-CZ",
+    "featured": "1",
+    "text_source":"machu-picchu.html",
+    "metadesc":"Stručný popis této lokality ležící 2 430 m nad mořem uprostřed tropického horského lesa.",
+    "fields": {
+        "location-cs-cz":"S13 11 5.762 W72 32 0.395",
+        "year-of-inscription-cs-cz":"1983"
+    },
+    "tags": ["cultural-site-cs-cz"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/machu-picchu-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/machu-picchu-200.jpg?width=200&height=150",
+        "image_intro_alt":"Klasický pohled na ruiny na vrcholu kopce",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/machu-picchu-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/machu-picchu-400.jpg?width=400&height=300",
+        "image_fulltext_alt":"Klasický pohled na ruiny na vrcholu kopce",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Obrova cesta",
+    "alias":"giants-causeway-cs-cz",
+    "category_alias":"europe-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"giants-causeway.html",
+    "featured": "1",
+    "metadesc":"Prozkoumejte čedičové útesy podél mořského pobřeží na okraji antrimské plošiny v Severním Irsku",
+    "fields": {
+        "location-cs-cz":"N55 14 27 W6 30 42",
+        "year-of-inscription-cs-cz":"1986"
+    },
+    "tags": ["natural-site-cs-cz", "volcanic-site-cs-cz"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/giants-causeway-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/giants-causeway-200.jpg?width=200&height=143",
+        "image_intro_alt":"Čedičové sloupce vzniklé v silné vodorovné vrstvě magmatu",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/giants-causeway-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/giants-causeway-400.jpg?width=400&height=286",
+        "image_fulltext_alt":"Čedičové sloupce vzniklé v silné vodorovné vrstvě magmatu",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Pyramidy v Gíze",
+    "alias":"pyramids-of-giza-cs-cz",
+    "category_alias":"africa-cs-cz",
+    "language":"cs-CZ",
+    "featured": "0",
+    "text_source":"pyramids-of-giza.html",
+    "metadesc":"Obdivujte mimořádné pohřební památky Staré říše Egypta.",
+    "fields": {
+        "location-cs-cz":"",
+        "year-of-inscription-cs-cz":"1979"
+    },
+    "tags": ["cultural-site-cs-cz"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/giza-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/giza-200.jpg?width=200&height=133",
+        "image_intro_alt":"Sfinga s pyramidou v Gíze v pozadí",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/giza-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/giza-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Sfinga s pyramidou v Gíze v pozadí",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Národní park Serengeti",
+    "alias":"serengeti-national-park-cs-cz",
+    "category_alias":"africa-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"serengeti-national-park.html",
+    "metadesc":"Prozkoumejte rozlehlé pláně Serengeti a sledujte každoroční migraci obrovských stád býložravců, za nimiž putují jejich predátoři.",
+    "fields": {
+        "location-cs-cz":"S2 44 24 E34 51 32.4",
+        "year-of-inscription-cs-cz":"1981"
+    },
+    "tags": ["natural-site-cs-cz", "wildlife-site-cs-cz"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/serengeti-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/serengeti-200.jpg?width=200&height=133",
+        "image_intro_alt":"Sloni a zebry",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/serengeti-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/serengeti-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Sloni a zebry",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Chráněná oblast Ngorongoro",
+    "alias":"ngorongoro-conservation-area-cs-cz",
+    "category_alias":"africa-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"ngorongoro-conservation-area.html",
+    "featured": "1",
+    "metadesc":"Rozlehlé plochy vysočin, savan, lesíků a lesů, kde divoká zvěř žije společně s polokočovnými pastevci kmene Masajů.",
+    "fields": {
+        "location-cs-cz":"S S3 11 13.992 E35 32 26.988",
+        "year-of-inscription-cs-cz":"1979"
+    },
+    "tags": ["natural-site-cs-cz", "volcanic-site-cs-cz", "wildlife-site-cs-cz"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/ngorongoro-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/ngorongoro-200.jpg?width=200&height=133",
+        "image_intro_alt":"Zvířata se pohybují po dně kráteru, v dálce je kráterová stěna",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/ngorongoro-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/ngorongoro-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Zvířata se pohybují po dně kráteru, v dálce je kráterová stěna",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"O památkách UNESCO",
+    "alias":"about-unesco-sites-cs-cz",
+    "category_alias":"about-unesco-cs-cz",
+    "language":"cs-CZ",
+    "text_source":"about-unesco-sites.html",
+    "hits":"135",
+    "metadesc":"Stručný úvod do památek světového dědictví UNESCO.",
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/serengeti-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/serengeti-200.jpg?width=200&height=133",
+        "image_intro_alt":"Sloni a zebry",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/serengeti-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/serengeti-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Sloni a zebry",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+}]

@@ -1,0 +1,647 @@
+[
+{
+    "title":"Datum",
+    "category":"",
+    "name":"demo-date-cs-cz",
+    "label":"Datum",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"calendar",
+    "description":"<p>Obecné datumové pole pro použití v podformulářích.</p>",
+    "note":"",
+    "state":1,
+    "language":"cs-CZ",
+    "only_use_in_subform":"1",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":""
+},
+{
+    "title":"W3W",
+    "category":"",
+    "name":"w3w-cs-cz",
+    "label":"W3W",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"text",
+    "description":"<p>Lokace památky podle What3words.</p>",
+    "note":"",
+    "state":1,
+    "language":"cs-CZ",
+    "only_use_in_subform":"1",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":""
+},
+{
+    "title":"Hodnocení",
+    "category":"",
+    "name":"rating-cs-cz",
+    "label":"Hodnocení",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"integer",
+    "description":"<p>Hodnocení památky na stupnici od 0 do 5.</p>",
+    "note":"",
+    "state":1,
+    "language":"cs-CZ",
+    "only_use_in_subform":"1",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "first":"0",
+        "last":"5",
+        "step":"1"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":""
+},
+{
+    "title":"Pole podformuláře: Lokality",
+    "category":"",
+    "name":"subform-field-locations-cs-cz",
+    "label":"Pole podformuláře: Lokality",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"subform",
+    "description":"Pole pro zaznamenání údajů z různých míst.",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "hint":"","class":"",
+        "label_class":"",
+        "show_on":"",
+        "showon":"",
+        "render_class":"",
+        "value_render_class":"",
+        "showlabel":"1",
+        "label_render_class":"",
+        "display":"2",
+        "prefix":"",
+        "suffix":"",
+        "layout":"",
+        "display_readonly":"2",
+        "searchindex":"0",
+        "form_layout":""
+    },
+    "fieldparams":{
+        "repeat":"1",
+        "max_rows":"",
+        "options":{
+            "option0":{"customfield":"Datum","render_values":"1"},
+            "option1":{"customfield":"W3W","render_values":"1"},
+            "option2":{"customfield":"Hodnocení","render_values":"1"}
+        }
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Příroda"
+},
+{
+    "title":"Rok zápisu",
+    "category":"heritage-cs-cz",
+    "name":"year-of-inscription-cs-cz",
+    "label":"Year Inscribed",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"integer",
+    "description":"<p>Rok, kdy byla památka přidána na seznam UNESCO.</p>",
+    "note":"",
+    "state":1,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "multiple":"",
+        "first":"1972",
+        "last":"2026",
+        "step":"1"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Údaje o památce"
+},
+{
+    "title":"Poloha",
+    "category":"heritage-cs-cz",
+    "name":"location-cs-cz",
+    "label":"Poloha",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"text",
+    "description":"<p>Zeměpisná šířka a délka památky.</p>",
+    "note":"",
+    "state":1,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Údaje o památce"
+},
+{
+    "title":"Zvuk: Ukázková stopa",
+    "category":"demonstrations-cs-cz",
+    "name":"audio-cs-cz",
+    "label":"Zvuk: Ukázková stopa",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"audio",
+    "description":"<p>Zvukový popis.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"local-files:/demodata/heritage",
+        "types":"audios",
+        "css_class":""
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"Kalendář: Datum fotografie",
+    "category":"demonstrations-cs-cz",
+    "name":"calendar-cs-cz",
+    "label":"Kalendář: Datum fotografie",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"calendar",
+    "description":"<p>Datum pořízení fotografie může být důležité u sezónních položek.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"Zaškrtávací políčka: Rozmnožování",
+    "category":"demonstrations-cs-cz",
+    "name":"checkboxes-cs-cz",
+    "label":"Zaškrtávací políčka: Rozmnožování",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"checkboxes",
+    "description":"<p>Vyberte jednu nebo více položek ze skupiny zaškrtávacích polí.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "options":{
+            "options0":{"name":"Semeno","value":"1"},
+            "options1":{"name":"Řízek","value":"2"},
+            "options2":{"name":"Cibulka","value":"3"}
+        }
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Květiny"
+},
+{
+    "title":"Barva: Barva květu",
+    "category":"demonstrations-cs-cz",
+    "name":"color-cs-cz",
+    "label":"Colour: Flower",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"color",
+    "description":"<p>Select a colour with a widget.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "colour":"4e3ac2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Květiny"
+},
+{
+    "title":"Dokument: Stažení",
+    "category":"demonstrations-cs-cz",
+    "name":"document-cs-cz",
+    "label":"Dokument: Stažení",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"document",
+    "description":"<p>Vyberte dokument.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"local-files:\/",
+        "preview":"",
+        "css_class":"",
+        "types":"documents"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"Editor: Pěstování",
+    "category":"demonstrations-cs-cz",
+    "name":"editor-cs-cz",
+    "label":"Editor: Pěstování",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"editor",
+    "description":"<p>Pole pro poznámky k pěstování.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "cultivation-cs-cz":"Zvonky rostou nejlépe v polostínu, ve vlhké, dobře odvodněné půdě bohaté na organické látky."
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"Celé číslo: Odolnost RHS",
+    "category":"demonstrations-cs-cz",
+    "name":"integer-cs-cz",
+    "label":"Celé číslo: Odolnost RHS",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"integer",
+    "description":"<p>Číslo v rozsahu 1–7 označující hodnotu odolnosti této květiny podle Královské zahradnické společnosti.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "multiple":"",
+        "first":"1",
+        "last":"7",
+        "step":"1"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Květiny"
+},
+{
+    "title":"Seznam: Rozšíření",
+    "category":"demonstrations-cs-cz",
+    "name":"list-items-cs-cz",
+    "label":"Seznam: Rozšíření",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"list",
+    "description":"<p>Select one or more from a number of list items.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "options":{
+            "options0":{"name":"Afrika","value":"1"},
+            "options1":{"name":"Asie","value":"2"},
+            "options2":{"name":"Evropa","value":"3"}
+        }
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"Seznam obrázků: Barvy květů",
+    "category":"demonstrations-cs-cz",
+    "name":"images-list-cs-cz",
+    "label":"Seznam obrázků: Barvy květů",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"imagelist",
+    "description":"<p>Přidejte do seznamu jeden nebo více obrázků.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"demodata/heritage",
+        "multiple":"1",
+        "image_class":"me-2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"Média: Typický výskyt",
+    "category":"demonstrations-cs-cz",
+    "name":"media-cs-cz",
+    "label":"Média: Typický výskyt",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"media",
+    "description":"<p>Vyberte položku ze složky médií.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"local-images:/demodata/heritage",
+        "image_class":"ms-2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"Poznámka: Další informace",
+    "category":"demonstrations-cs-cz",
+    "name":"note-cs-cz",
+    "label":"Poznámka: Další informace",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"note",
+    "description":"<p>Vytvořte informace pro uživatele administrace nebo webu.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1",
+        "display_frontend":"1"
+    },
+    "fieldparams":{
+        "label":"Právní informace",
+        "description":"V některých právních řádech může být trhání zvonků trestným činem!",
+        "class":"alert alert-info m-2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"Číslo: Hmotnost semene",
+    "category":"demonstrations-cs-cz",
+    "name":"number-cs-cz",
+    "label":"Číslo: Hmotnost semene",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"number",
+    "description":"<p>Uveďte průměrnou hmotnost semene.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "currency":"1",
+        "symbol":" milligrams",
+        "position":"1",
+        "decimals":"2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"Přepínače: Životní cyklus",
+    "category":"demonstrations-cs-cz",
+    "name":"radio-cs-cz",
+    "label":"Přepínače: Životní cyklus",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"radio",
+    "description":"<p>Vyberte typ životního cyklu.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "options":{
+            "options0":{"name":"- Vyberte -","value":""},
+            "options1":{"name":"Jednoletá","value":"annual"},
+            "options2":{"name":"Dvouletá","value":"biennial"},
+            "options3":{"name":"Vytrvalá","value":"perennial"}
+        }
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"SQL: Původní rozšíření",
+    "category":"demonstrations-cs-cz",
+    "name":"sql-cs-cz",
+    "label":"SQL: Původní rozšíření",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"sql",
+    "description":"<p>Vyberte jeden nebo více kontinentů, kde je tento druh původní.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "query":"SELECT a.alias AS value, a.title AS text \r\nFROM `lje7b_categories` AS `a` \r\nLEFT JOIN `lje7b_languages` AS `l` ON `l`.`lang_code` = `a`.`language` \r\nWHERE `a`.`path` \r\nLIKE 'heritage-%\/%' AND `l`.`lang_code` = 'cs-CZ' \r\nORDER BY a.lft; ","header":"- Select Continent -","multiple":1
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"Text: Latinský název",
+    "category":"demonstrations-cs-cz",
+    "name":"text-cs-cz",
+    "label":"Text: Vědecký název",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"text",
+    "description":"<p>Vědecký název tohoto exempláře.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Příroda"
+},
+{
+    "title":"Textová oblast: Klasifikace",
+    "category":"demonstrations-cs-cz",
+    "name":"textarea-cs-cz",
+    "label":"Textová oblast: Klasifikace",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"textarea",
+    "description":"<p>Popis vědecké klasifikace exempláře.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "rows":"3",
+        "cols":"128"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"URL: Další informace",
+    "category":"demonstrations-cs-cz",
+    "name":"url-cs-cz",
+    "label":"URL: Další informace",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"url",
+    "description":"<p>Uveďte URL s dalšími informacemi.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"Uživatel: Autor",
+    "category":"demonstrations-cs-cz",
+    "name":"user-cs-cz",
+    "label":"Uživatel: Autor",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"user",
+    "description":"<p>Informace o autorovi tohoto článku.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"Seznam uživatelských skupin: Vedoucí",
+    "category":"demonstrations-cs-cz",
+    "name":"usergrouplist-cs-cz",
+    "label":"Seznam uživatelských skupin: Vedoucí",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"usergrouplist",
+    "description":"<p>Informace o uživatelských skupinách.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "multiple":"1"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+},
+{
+    "title":"Video: Ukázkový klip",
+    "category":"demonstrations-cs-cz",
+    "name":"video-cs-cz",
+    "label":"Video: Ukázkový klip",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"video",
+    "description":"<p>Ukázkový videoklip.</p>",
+    "note":"",
+    "state":0,
+    "language":"cs-CZ",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"local-files:/demodata/heritage",
+        "types":"videos",
+        "video_poster":"1",
+        "css_class":""
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Ukázky"
+}]

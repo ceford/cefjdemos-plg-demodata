@@ -1,0 +1,31 @@
+[{
+    "title":"Údaje o památce",
+    "description":"<p>Skupina polí obsahující údaje o památkách.</p>",
+    "context":"com_content.article",
+    "state":1,
+    "id":0,
+    "language":"cs-CZ"
+},{
+    "title":"Ukázky",
+    "description":"<p>Skupina polí používaná k předvedení jednotlivých typů polí.</p>",
+    "context":"com_content.article",
+    "state":1,
+    "id":0,
+    "language":"cs-CZ"
+},
+{
+    "title":"Příroda",
+    "description":"<p>Skupina pro aspekty přírody vztahující se na všechna zvířata a rostliny.</p>",
+    "context":"com_content.article",
+    "state":1,
+    "id":0,
+    "language":"cs-CZ"
+},
+{
+    "title":"Květiny",
+    "description":"<p>Pole, která se vztahují pouze na kvetoucí rostliny.</p>",
+    "context":"com_content.article",
+    "state":1,
+    "id":0,
+    "language":"cs-CZ"
+}]

@@ -1,0 +1,206 @@
+[{
+    "title":"Blog",
+    "alias":"blog-cs-cz",
+    "level":1,
+    "path":"blog",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Kategorie pro blogové příspěvky používané v pracovním postupu.</p>",
+    "params": {
+    }
+},
+{
+    "title":"Newsletter",
+    "alias":"newsletter-cs-cz",
+    "level":1,
+    "path":"newsletter-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Kategorie pro články newsletteru.</p>",
+    "workflow_title":"Newsletter Workflow",
+    "params": {
+        "category_layout":"",
+        "image":"",
+        "image_alt":"",
+        "workflow_id":""
+    }
+},
+{
+    "title":"O UNESCO",
+    "alias":"about-unesco-cs-cz",
+    "level":1,
+    "path":"about-unesco-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Obecné informace o památkách světového dědictví UNESCO.</p>",
+    "params": {
+        "image": "images/demodata/heritage/world-heritage-sites-crop.jpg#joomlaImage://local-images/demodata/heritage/world-heritage-sites-crop.jpg?width=1440&height=333",
+        "imag_alt": "Oříznutá mapa světa zobrazující výběr památek světového dědictví."
+    }
+},
+{
+    "title":"Památky světového dědictví",
+    "alias":"heritage-cs-cz",
+    "level":1,
+    "path":"heritage-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Nadřazená kategorie pro podkategorie památek světového dědictví UNESCO.</p>",
+    "params": {
+        "image": "images/demodata/heritage/world-heritage-sites-crop.jpg#joomlaImage://local-images/demodata/heritage/world-heritage-sites-crop.jpg?width=1440&height=333",
+        "imag_alt": "Oříznutá mapa světa zobrazující výběr památek světového dědictví."
+    }
+},
+{
+    "title":"Afrika",
+    "alias":"africa-cs-cz",
+    "parent_alias":"heritage-cs-cz",
+    "level":2,
+    "path":"heritage/africa-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Seznam památek světového dědictví UNESCO v Africe.</p>",
+    "params": {
+        "image": "images/demodata/heritage/serengeti-crop.jpg#joomlaImage://local-images/demodata/heritage/serengeti-crop.jpg?width=1440&height=333",
+        "imag_alt": "Obrázek vytvořený umělou inteligencí zachycující zvířata pohybující se po Serengeti"
+    }
+},
+{
+    "title":"Americas",
+    "alias":"americas-cs-cz",
+    "parent_alias":"heritage-cs-cz",
+    "level":2,
+    "path":"heritage/americas-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Seznam památek světového dědictví UNESCO v Amerikách.</p>"
+},
+{
+    "title":"Asie",
+    "alias":"asia-cs-cz",
+    "parent_alias":"heritage-cs-cz",
+    "level":2,
+    "path":"heritage/asia-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Seznam památek světového dědictví UNESCO v Asii.</p>"
+},
+{
+    "title":"Evropa",
+    "alias":"europe-cs-cz",
+    "parent_alias":"heritage-cs-cz",
+    "level":2,
+    "path":"heritage/europe-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Seznam památek světového dědictví UNESCO v Evropě.</p>"
+},
+{
+    "title":"Oceánie",
+    "alias":"oceania-cs-cz",
+    "parent_alias":"heritage-cs-cz",
+    "level":2,
+    "path":"heritage/oceania-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Seznam památek světového dědictví UNESCO v Oceánii.</p>"
+},
+{
+    "title":"Ukázky",
+    "alias":"demonstrations-cs-cz",
+    "parent_alias":"",
+    "level":1,
+    "path":"demonstrations-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Články vytvořené za účelem předvedení funkcí Joomly.</p>"
+},
+{
+    "title":"Zprávy Joomla",
+    "alias":"joomla-news-cs-cz",
+    "parent_alias":"",
+    "level":1,
+    "path":"joomla-news-cs-cz",
+    "extension":"com_newsfeeds",
+    "language":"cs-CZ",
+    "description":"<p>Kategorie pro více zdrojů zpráv Joomla.</p>"
+},
+{
+    "title":"Ukázkoví zaměstnanci",
+    "alias":"demo-staff-cs-cz",
+    "level":1,
+    "path":"demo-staff",
+    "extension":"com_contact",
+    "language":"cs-CZ",
+    "description":"<p>Nadřazená kategorie pro kontakty ukázkových zaměstnanců.</p>"
+},
+{
+    "title":"Ukázkový obchod",
+    "alias":"demo-shop-cs-cz",
+    "parent_alias":"demo-staff",
+    "level":2,
+    "path":"demo-staff/demo-shop",
+    "extension":"com_contact",
+    "language":"cs-CZ",
+    "description":"<p>Podkategorie pro kontakty zaměstnanců ukázkového obchodu.</p>"
+},
+{
+    "title":"Demo Apiary",
+    "alias":"demo-apiary-cs-cz",
+    "parent_alias":"demo-staff",
+    "level":2,
+    "path":"demo-staff/demo-apiary",
+    "extension":"com_contact",
+    "language":"cs-CZ",
+    "description":"<p>Podkategorie pro kontakty zaměstnanců ukázkového včelína.</p>"
+},
+{
+    "title":"Příroda",
+    "alias":"nature-cs-cz",
+    "level":1,
+    "path":"nature-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Parent category for articles about the living world.</p>"
+},
+{
+    "title":"Birds",
+    "alias":"nature-birds-cs-cz",
+    "parent_alias":"nature-cs-cz",
+    "level":2,
+    "path":"nature-cs-cz/nature-birds-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Category for articles about birds.</p>"
+},
+{
+    "title":"Květiny",
+    "alias":"nature-flowers-cs-cz",
+    "parent_alias":"nature-cs-cz",
+    "level":2,
+    "path":"nature-cs-cz/nature-flowers-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Category for articles about flowers.</p>"
+},
+{
+    "title":"Mammals",
+    "alias":"nature-mammals-cs-cz",
+    "parent_alias":"nature-cs-cz",
+    "level":2,
+    "path":"nature-cs-cz/nature-mammals-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Category for articles about mammals.</p>"
+},
+{
+    "title":"Trees",
+    "alias":"nature-trees-cs-cz",
+    "parent_alias":"nature-cs-cz",
+    "level":2,
+    "path":"nature-cs-cz/nature-trees-cs-cz",
+    "extension":"com_content",
+    "language":"cs-CZ",
+    "description":"<p>Category for articles about trees.</p>"
+}
+]
