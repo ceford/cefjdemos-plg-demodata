@@ -1,0 +1,31 @@
+[{
+    "title":"Δεδομένα μνημείου",
+    "description":"<p>Αυτή είναι μια ομάδα πεδίων που περιέχει δεδομένα για μνημεία.</p>",
+    "context":"com_content.article",
+    "state":1,
+    "id":0,
+    "language":"el-GR"
+},{
+    "title":"Επιδείξεις",
+    "description":"<p>Αυτή είναι μια ομάδα πεδίων που χρησιμοποιείται για την επίδειξη κάθε τύπου πεδίου.</p>",
+    "context":"com_content.article",
+    "state":1,
+    "id":0,
+    "language":"el-GR"
+},
+{
+    "title":"Φύση",
+    "description":"<p>Ομάδα για πτυχές της φύσης που αφορούν όλα τα ζώα και τα φυτά.</p>",
+    "context":"com_content.article",
+    "state":1,
+    "id":0,
+    "language":"el-GR"
+},
+{
+    "title":"Λουλούδια",
+    "description":"<p>Πεδία που αφορούν μόνο ανθοφόρα φυτά.</p>",
+    "context":"com_content.article",
+    "state":1,
+    "id":0,
+    "language":"el-GR"
+}]

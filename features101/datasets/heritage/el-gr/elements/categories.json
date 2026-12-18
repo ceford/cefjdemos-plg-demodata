@@ -1,0 +1,206 @@
+[{
+    "title":"Ιστολόγιο",
+    "alias":"blog-el-gr",
+    "level":1,
+    "path":"blog",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Κατηγορία για αναρτήσεις ιστολογίου που χρησιμοποιούνται σε μια ροή εργασίας.</p>",
+    "params": {
+    }
+},
+{
+    "title":"Ενημερωτικό δελτίο",
+    "alias":"newsletter-el-gr",
+    "level":1,
+    "path":"newsletter-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Κατηγορία για άρθρα ενημερωτικού δελτίου.</p>",
+    "workflow_title":"Newsletter Workflow",
+    "params": {
+        "category_layout":"",
+        "image":"",
+        "image_alt":"",
+        "workflow_id":""
+    }
+},
+{
+    "title":"Σχετικά με την UNESCO",
+    "alias":"about-unesco-el-gr",
+    "level":1,
+    "path":"about-unesco-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Γενικές πληροφορίες για τα Μνημεία Παγκόσμιας Κληρονομιάς της UNESCO.</p>",
+    "params": {
+        "image": "images/demodata/heritage/world-heritage-sites-crop.jpg#joomlaImage://local-images/demodata/heritage/world-heritage-sites-crop.jpg?width=1440&height=333",
+        "imag_alt": "Ένας αποκομμένος χάρτης του κόσμου που δείχνει μια επιλογή Μνημείων Παγκόσμιας Κληρονομιάς."
+    }
+},
+{
+    "title":"Μνημεία Παγκόσμιας Κληρονομιάς",
+    "alias":"heritage-el-gr",
+    "level":1,
+    "path":"heritage-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Γονική κατηγορία για υποκατηγορίες Μνημείων Παγκόσμιας Κληρονομιάς της UNESCO.</p>",
+    "params": {
+        "image": "images/demodata/heritage/world-heritage-sites-crop.jpg#joomlaImage://local-images/demodata/heritage/world-heritage-sites-crop.jpg?width=1440&height=333",
+        "imag_alt": "Ένας αποκομμένος χάρτης του κόσμου που δείχνει μια επιλογή Μνημείων Παγκόσμιας Κληρονομιάς."
+    }
+},
+{
+    "title":"Αφρική",
+    "alias":"africa-el-gr",
+    "parent_alias":"heritage-el-gr",
+    "level":2,
+    "path":"heritage/africa-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Κατάλογος Μνημείων Παγκόσμιας Κληρονομιάς της UNESCO στην Αφρική.</p>",
+    "params": {
+        "image": "images/demodata/heritage/serengeti-crop.jpg#joomlaImage://local-images/demodata/heritage/serengeti-crop.jpg?width=1440&height=333",
+        "imag_alt": "Εικόνα δημιουργημένη από τεχνητή νοημοσύνη με ζώα που περιπλανώνται στο Σερενγκέτι"
+    }
+},
+{
+    "title":"Americas",
+    "alias":"americas-el-gr",
+    "parent_alias":"heritage-el-gr",
+    "level":2,
+    "path":"heritage/americas-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Κατάλογος Μνημείων Παγκόσμιας Κληρονομιάς της UNESCO στην Αμερική.</p>"
+},
+{
+    "title":"Ασία",
+    "alias":"asia-el-gr",
+    "parent_alias":"heritage-el-gr",
+    "level":2,
+    "path":"heritage/asia-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Κατάλογος Μνημείων Παγκόσμιας Κληρονομιάς της UNESCO στην Ασία.</p>"
+},
+{
+    "title":"Ευρώπη",
+    "alias":"europe-el-gr",
+    "parent_alias":"heritage-el-gr",
+    "level":2,
+    "path":"heritage/europe-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Κατάλογος Μνημείων Παγκόσμιας Κληρονομιάς της UNESCO στην Ευρώπη.</p>"
+},
+{
+    "title":"Ωκεανία",
+    "alias":"oceania-el-gr",
+    "parent_alias":"heritage-el-gr",
+    "level":2,
+    "path":"heritage/oceania-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Κατάλογος Μνημείων Παγκόσμιας Κληρονομιάς της UNESCO στην Ωκεανία.</p>"
+},
+{
+    "title":"Επιδείξεις",
+    "alias":"demonstrations-el-gr",
+    "parent_alias":"",
+    "level":1,
+    "path":"demonstrations-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Άρθρα που δημιουργήθηκαν για την επίδειξη των δυνατοτήτων του Joomla.</p>"
+},
+{
+    "title":"Νέα Joomla",
+    "alias":"joomla-news-el-gr",
+    "parent_alias":"",
+    "level":1,
+    "path":"joomla-news-el-gr",
+    "extension":"com_newsfeeds",
+    "language":"el-GR",
+    "description":"<p>Κατηγορία για πολλαπλές ροές ειδήσεων Joomla.</p>"
+},
+{
+    "title":"Προσωπικό επίδειξης",
+    "alias":"demo-staff-el-gr",
+    "level":1,
+    "path":"demo-staff",
+    "extension":"com_contact",
+    "language":"el-GR",
+    "description":"<p>Γονική κατηγορία για το προσωπικό στις επαφές επίδειξης.</p>"
+},
+{
+    "title":"Κατάστημα επίδειξης",
+    "alias":"demo-shop-el-gr",
+    "parent_alias":"demo-staff",
+    "level":2,
+    "path":"demo-staff/demo-shop",
+    "extension":"com_contact",
+    "language":"el-GR",
+    "description":"<p>Κατηγορία-παιδί για το προσωπικό του καταστήματος στις επαφές επίδειξης.</p>"
+},
+{
+    "title":"Demo Apiary",
+    "alias":"demo-apiary-el-gr",
+    "parent_alias":"demo-staff",
+    "level":2,
+    "path":"demo-staff/demo-apiary",
+    "extension":"com_contact",
+    "language":"el-GR",
+    "description":"<p>Κατηγορία-παιδί για το προσωπικό του Apiary στις επαφές επίδειξης.</p>"
+},
+{
+    "title":"Φύση",
+    "alias":"nature-el-gr",
+    "level":1,
+    "path":"nature-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Parent category for articles about the living world.</p>"
+},
+{
+    "title":"Birds",
+    "alias":"nature-birds-el-gr",
+    "parent_alias":"nature-el-gr",
+    "level":2,
+    "path":"nature-el-gr/nature-birds-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Category for articles about birds.</p>"
+},
+{
+    "title":"Λουλούδια",
+    "alias":"nature-flowers-el-gr",
+    "parent_alias":"nature-el-gr",
+    "level":2,
+    "path":"nature-el-gr/nature-flowers-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Category for articles about flowers.</p>"
+},
+{
+    "title":"Mammals",
+    "alias":"nature-mammals-el-gr",
+    "parent_alias":"nature-el-gr",
+    "level":2,
+    "path":"nature-el-gr/nature-mammals-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Category for articles about mammals.</p>"
+},
+{
+    "title":"Trees",
+    "alias":"nature-trees-el-gr",
+    "parent_alias":"nature-el-gr",
+    "level":2,
+    "path":"nature-el-gr/nature-trees-el-gr",
+    "extension":"com_content",
+    "language":"el-GR",
+    "description":"<p>Category for articles about trees.</p>"
+}
+]

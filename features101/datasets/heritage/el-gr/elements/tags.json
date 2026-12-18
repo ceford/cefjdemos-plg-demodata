@@ -1,0 +1,66 @@
+[
+{
+    "title":"Αγγλικές ετικέτες",
+    "alias":"tags-el-gr",
+    "description":"<p>Γονική ετικέτα για αγγλικές ετικέτες που χρησιμοποιούνται σε ενθέματα.</p>",
+    "parent_alias":"",
+    "language":"el-GR",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-secondary-subtle border border-secondary"
+    }
+},
+{
+    "title":"Πολιτιστικό μνημείο",
+    "alias":"cultural-site-el-gr",
+    "description":"<p>Μνημεία που έχουν χαρακτηριστεί σημαντικά για τον πολιτισμό τους.</p>",
+    "parent_alias":"tags-el-gr",
+    "language":"el-GR",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-warning-subtle border border-warning"
+    }
+},
+{
+    "title":"Φυσικό μνημείο",
+    "alias":"natural-site-el-gr",
+    "description":"<p>Μνημεία που έχουν χαρακτηριστεί σημαντικά για τη φύση τους.</p>",
+    "parent_alias":"tags-el-gr",
+    "language":"el-GR",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-success-subtle border border-success"
+    }
+},
+{
+    "title":"Ηφαιστειακό μνημείο",
+    "alias":"volcanic-site-el-gr",
+    "description":"<p>Μνημεία που σχετίζονται με τρέχουσα ή παρελθούσα ηφαιστειακή δραστηριότητα.</p>",
+    "parent_alias":"tags-el-gr",
+    "language":"el-GR",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-danger-subtle border border-danger"
+    }
+},
+{
+    "title":"Άγρια ζωή",
+    "alias":"wildlife-site-el-gr",
+    "description":"<p>Μνημεία που ξεχωρίζουν για την άγρια πανίδα τους.</p>",
+    "parent_alias":"tags-el-gr",
+    "language":"el-GR",
+    "published":1,
+    "id":0,
+    "params":{
+        "tag_layout":"",
+        "tag_link_class":"bg-info-subtle border border-info"
+    }
+}]

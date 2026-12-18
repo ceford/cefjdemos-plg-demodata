@@ -1,0 +1,647 @@
+[
+{
+    "title":"Ημερομηνία",
+    "category":"",
+    "name":"demo-date-el-gr",
+    "label":"Ημερομηνία",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"calendar",
+    "description":"<p>Ένα πεδίο ημερομηνίας γενικής χρήσης για υποφόρμες.</p>",
+    "note":"",
+    "state":1,
+    "language":"el-GR",
+    "only_use_in_subform":"1",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":""
+},
+{
+    "title":"W3W",
+    "category":"",
+    "name":"w3w-el-gr",
+    "label":"W3W",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"text",
+    "description":"<p>Η τοποθεσία What3Words ενός μνημείου.</p>",
+    "note":"",
+    "state":1,
+    "language":"el-GR",
+    "only_use_in_subform":"1",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":""
+},
+{
+    "title":"Αξιολόγηση",
+    "category":"",
+    "name":"rating-el-gr",
+    "label":"Αξιολόγηση",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"integer",
+    "description":"<p>Η αξιολόγηση ενός μνημείου σε κλίμακα από 0 έως 5.</p>",
+    "note":"",
+    "state":1,
+    "language":"el-GR",
+    "only_use_in_subform":"1",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "first":"0",
+        "last":"5",
+        "step":"1"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":""
+},
+{
+    "title":"Πεδίο υποφόρμας: Τοποθεσίες",
+    "category":"",
+    "name":"subform-field-locations-el-gr",
+    "label":"Πεδίο υποφόρμας: Τοποθεσίες",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"subform",
+    "description":"Ένα πεδίο για την καταγραφή δεδομένων από διαφορετικές τοποθεσίες.",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "hint":"","class":"",
+        "label_class":"",
+        "show_on":"",
+        "showon":"",
+        "render_class":"",
+        "value_render_class":"",
+        "showlabel":"1",
+        "label_render_class":"",
+        "display":"2",
+        "prefix":"",
+        "suffix":"",
+        "layout":"",
+        "display_readonly":"2",
+        "searchindex":"0",
+        "form_layout":""
+    },
+    "fieldparams":{
+        "repeat":"1",
+        "max_rows":"",
+        "options":{
+            "option0":{"customfield":"Ημερομηνία","render_values":"1"},
+            "option1":{"customfield":"W3W","render_values":"1"},
+            "option2":{"customfield":"Αξιολόγηση","render_values":"1"}
+        }
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Φύση"
+},
+{
+    "title":"Έτος εγγραφής",
+    "category":"heritage-el-gr",
+    "name":"year-of-inscription-el-gr",
+    "label":"Year Inscribed",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"integer",
+    "description":"<p>Το έτος κατά το οποίο το μνημείο προστέθηκε στον κατάλογο της UNESCO.</p>",
+    "note":"",
+    "state":1,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "multiple":"",
+        "first":"1972",
+        "last":"2026",
+        "step":"1"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Δεδομένα μνημείου"
+},
+{
+    "title":"Τοποθεσία",
+    "category":"heritage-el-gr",
+    "name":"location-el-gr",
+    "label":"Τοποθεσία",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"text",
+    "description":"<p>Το γεωγραφικό πλάτος και μήκος του μνημείου.</p>",
+    "note":"",
+    "state":1,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Δεδομένα μνημείου"
+},
+{
+    "title":"Ήχος: Δείγμα κομματιού",
+    "category":"demonstrations-el-gr",
+    "name":"audio-el-gr",
+    "label":"Ήχος: Δείγμα κομματιού",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"audio",
+    "description":"<p>Μια περιγραφή ήχου.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"local-files:/demodata/heritage",
+        "types":"audios",
+        "css_class":""
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"Ημερολόγιο: Ημερομηνία φωτογραφίας",
+    "category":"demonstrations-el-gr",
+    "name":"calendar-el-gr",
+    "label":"Ημερολόγιο: Ημερομηνία φωτογραφίας",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"calendar",
+    "description":"<p>Η ημερομηνία λήψης μιας φωτογραφίας μπορεί να είναι σημαντική για εποχικά στοιχεία.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"Πλαίσια επιλογής: Πολλαπλασιασμός",
+    "category":"demonstrations-el-gr",
+    "name":"checkboxes-el-gr",
+    "label":"Πλαίσια επιλογής: Πολλαπλασιασμός",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"checkboxes",
+    "description":"<p>Επιλέξτε ένα ή περισσότερα από διάφορα στοιχεία πλαισίων επιλογής.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "options":{
+            "options0":{"name":"Σπόρος","value":"1"},
+            "options1":{"name":"Μόσχευμα","value":"2"},
+            "options2":{"name":"Βολβός","value":"3"}
+        }
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Λουλούδια"
+},
+{
+    "title":"Χρώμα: Χρώμα λουλουδιού",
+    "category":"demonstrations-el-gr",
+    "name":"color-el-gr",
+    "label":"Colour: Flower",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"color",
+    "description":"<p>Select a colour with a widget.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "colour":"4e3ac2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Λουλούδια"
+},
+{
+    "title":"Έγγραφο: Λήψη",
+    "category":"demonstrations-el-gr",
+    "name":"document-el-gr",
+    "label":"Έγγραφο: Λήψη",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"document",
+    "description":"<p>Επιλέξτε ένα έγγραφο.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"local-files:\/",
+        "preview":"",
+        "css_class":"",
+        "types":"documents"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"Επεξεργαστής: Καλλιέργεια",
+    "category":"demonstrations-el-gr",
+    "name":"editor-el-gr",
+    "label":"Επεξεργαστής: Καλλιέργεια",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"editor",
+    "description":"<p>Πεδίο για σημειώσεις καλλιέργειας.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "cultivation-el-gr":"Οι καμπανούλες του δάσους αναπτύσσονται καλύτερα σε μερική σκιά, με υγρό, καλά αποστραγγιζόμενο έδαφος πλούσιο σε οργανική ύλη."
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"Ακέραιος: Ανθεκτικότητα RHS",
+    "category":"demonstrations-el-gr",
+    "name":"integer-el-gr",
+    "label":"Ακέραιος: Ανθεκτικότητα RHS",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"integer",
+    "description":"<p>Ένας αριθμός από 1 έως 7 που υποδεικνύει την τιμή ανθεκτικότητας της Βασιλικής Εταιρείας Κηπουρικής για αυτό το λουλούδι.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "multiple":"",
+        "first":"1",
+        "last":"7",
+        "step":"1"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Λουλούδια"
+},
+{
+    "title":"Λίστα: Εξάπλωση",
+    "category":"demonstrations-el-gr",
+    "name":"list-items-el-gr",
+    "label":"Λίστα: Εξάπλωση",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"list",
+    "description":"<p>Select one or more from a number of list items.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "options":{
+            "options0":{"name":"Αφρική","value":"1"},
+            "options1":{"name":"Ασία","value":"2"},
+            "options2":{"name":"Ευρώπη","value":"3"}
+        }
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"Λίστα εικόνων: Χρώματα λουλουδιών",
+    "category":"demonstrations-el-gr",
+    "name":"images-list-el-gr",
+    "label":"Λίστα εικόνων: Χρώματα λουλουδιών",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"imagelist",
+    "description":"<p>Προσθέστε μία ή περισσότερες εικόνες σε μια λίστα.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"demodata/heritage",
+        "multiple":"1",
+        "image_class":"me-2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"Πολυμέσα: Τυπική εμφάνιση",
+    "category":"demonstrations-el-gr",
+    "name":"media-el-gr",
+    "label":"Πολυμέσα: Τυπική εμφάνιση",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"media",
+    "description":"<p>Επιλέξτε ένα στοιχείο από έναν φάκελο πολυμέσων.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"local-images:/demodata/heritage",
+        "image_class":"ms-2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"Σημείωση: Πρόσθετες πληροφορίες",
+    "category":"demonstrations-el-gr",
+    "name":"note-el-gr",
+    "label":"Σημείωση: Πρόσθετες πληροφορίες",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"note",
+    "description":"<p>Συντάξτε πληροφορίες για χρήστες του backend ή του frontend.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1",
+        "display_frontend":"1"
+    },
+    "fieldparams":{
+        "label":"Νομικές πληροφορίες",
+        "description":"Σε ορισμένες νομοθεσίες, η συλλογή καμπανουλών του δάσους μπορεί να αποτελεί ποινικό αδίκημα!",
+        "class":"alert alert-info m-2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"Αριθμός: Βάρος σπόρου",
+    "category":"demonstrations-el-gr",
+    "name":"number-el-gr",
+    "label":"Αριθμός: Βάρος σπόρου",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"number",
+    "description":"<p>Δώστε το μέσο βάρος ενός σπόρου.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "currency":"1",
+        "symbol":" milligrams",
+        "position":"1",
+        "decimals":"2"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"Κουμπιά επιλογής: Κύκλος ζωής",
+    "category":"demonstrations-el-gr",
+    "name":"radio-el-gr",
+    "label":"Κουμπιά επιλογής: Κύκλος ζωής",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"radio",
+    "description":"<p>Επιλέξτε τον τύπο του κύκλου ζωής.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "options":{
+            "options0":{"name":"- Επιλέξτε -","value":""},
+            "options1":{"name":"Ετήσιο","value":"annual"},
+            "options2":{"name":"Διετές","value":"biennial"},
+            "options3":{"name":"Πολυετές","value":"perennial"}
+        }
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"SQL: Αυτόχθονη εξάπλωση",
+    "category":"demonstrations-el-gr",
+    "name":"sql-el-gr",
+    "label":"SQL: Αυτόχθονη εξάπλωση",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"sql",
+    "description":"<p>Επιλέξτε μία ή περισσότερες ηπείρους όπου το είδος είναι αυτόχθονο.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "query":"SELECT a.alias AS value, a.title AS text \r\nFROM `lje7b_categories` AS `a` \r\nLEFT JOIN `lje7b_languages` AS `l` ON `l`.`lang_code` = `a`.`language` \r\nWHERE `a`.`path` \r\nLIKE 'heritage-%\/%' AND `l`.`lang_code` = 'el-GR' \r\nORDER BY a.lft; ","header":"- Select Continent -","multiple":1
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"Κείμενο: Λατινική ονομασία",
+    "category":"demonstrations-el-gr",
+    "name":"text-el-gr",
+    "label":"Κείμενο: Επιστημονική ονομασία",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"text",
+    "description":"<p>Η επιστημονική ονομασία αυτού του δείγματος.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Φύση"
+},
+{
+    "title":"Περιοχή κειμένου: Ταξινόμηση",
+    "category":"demonstrations-el-gr",
+    "name":"textarea-el-gr",
+    "label":"Περιοχή κειμένου: Ταξινόμηση",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"textarea",
+    "description":"<p>Περιγραφή της επιστημονικής ταξινόμησης ενός δείγματος.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "rows":"3",
+        "cols":"128"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"URL: Πρόσθετες πληροφορίες",
+    "category":"demonstrations-el-gr",
+    "name":"url-el-gr",
+    "label":"URL: Πρόσθετες πληροφορίες",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"url",
+    "description":"<p>Δώστε μια διεύθυνση URL για περισσότερες πληροφορίες.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"Χρήστης: Συντάκτης",
+    "category":"demonstrations-el-gr",
+    "name":"user-el-gr",
+    "label":"Χρήστης: Συντάκτης",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"user",
+    "description":"<p>Πληροφορίες για τον συντάκτη αυτού του άρθρου.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":"",
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"Λίστα ομάδων χρηστών: Επόπτες",
+    "category":"demonstrations-el-gr",
+    "name":"usergrouplist-el-gr",
+    "label":"Λίστα ομάδων χρηστών: Επόπτες",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"usergrouplist",
+    "description":"<p>Πληροφορίες για ομάδες χρηστών.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "multiple":"1"
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+},
+{
+    "title":"Βίντεο: Δείγμα αποσπάσματος",
+    "category":"demonstrations-el-gr",
+    "name":"video-el-gr",
+    "label":"Βίντεο: Δείγμα αποσπάσματος",
+    "default_value":"",
+    "context":"com_content.article",
+    "type":"video",
+    "description":"<p>Ένα δείγμα βίντεο.</p>",
+    "note":"",
+    "state":0,
+    "language":"el-GR",
+    "params":{
+        "showlabel":"1"
+    },
+    "fieldparams":{
+        "directory":"local-files:/demodata/heritage",
+        "types":"videos",
+        "video_poster":"1",
+        "css_class":""
+    },
+    "created_time":"NOW()",
+    "modified_time":"NOW()",
+    "id":0,
+    "parent_fieldgroup":"Επιδείξεις"
+}]

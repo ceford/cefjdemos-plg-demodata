@@ -1,0 +1,442 @@
+[
+{
+    "state":1,
+    "title":"Οκτώβριος: Το νερό γίνεται αίμα",
+    "alias":"newsletter-water-turns-to-blood-el-gr",
+    "category_alias":"newsletter-el-gr",
+    "language":"el-GR",
+    "text_source":"october-water-turns-to-blood.html",
+    "metadesc":"Μια αφήγηση για την πρώτη από τις 10 πληγές που έπληξαν την αρχαία Αίγυπτο την εποχή του Μωυσή.",
+    "created_by_name":"Arthur",
+    "created_by_alias":"Aaron",
+    "workflow":"Newsletter Workflow",
+    "stage":"Publish"
+},
+{
+    "state":1,
+    "title":"Νοέμβριος: Βάτραχοι",
+    "alias":"newsletter-frogs-el-gr",
+    "category_alias":"newsletter-el-gr",
+    "language":"el-GR",
+    "text_source":"november-frogs.html",
+    "metadesc":"Μια αφήγηση για τη δεύτερη από τις 10 πληγές που έπληξαν την αρχαία Αίγυπτο την εποχή του Μωυσή.",
+    "created_by_name":"Arthur",
+    "created_by_alias":"Aaron",
+    "workflow":"Newsletter Workflow",
+    "stage":"Publish"
+},
+{
+    "state":0,
+    "title":"Δεκέμβριος: Κουνούπια ή ψείρες",
+    "alias":"newsletter-gnats-or-lice-el-gr",
+    "category_alias":"newsletter-el-gr",
+    "language":"el-GR",
+    "text_source":"december-gnats-or-lice.html",
+    "metadesc":"Μια αφήγηση για την τρίτη από τις 10 πληγές που έπληξαν την αρχαία Αίγυπτο την εποχή του Μωυσή.",
+    "created_by_name":"Eddie",
+    "created_by_alias":"Miriam",
+    "workflow":"Newsletter Workflow",
+    "stage":"Draft"
+},
+{
+    "state":1,
+    "title":"Αποχαιρετιστήριο πάρτι",
+    "alias":"leaving-party-el-gr",
+    "category_alias":"demonstrations-el-gr",
+    "language":"el-GR",
+    "text_source":"leaving-party.html",
+    "metadesc":"Μερικά αποφθέγματα και φωτογραφίες από το αποχαιρετιστήριο πάρτι του Τζον."
+},
+{
+    "state":1,
+    "title":"Στατιστικά πληθυσμού",
+    "alias":"pop-stats-el-gr",
+    "category_alias":"demonstrations-el-gr",
+    "language":"el-GR",
+    "text_source":"pop-stats.html",
+    "metadesc":"Μια σύντομη περιγραφή των στατιστικών πληθυσμού ανά ήπειρο."
+},
+{
+    "state":1,
+    "title":"Ποίηση για τις καμπανούλες του δάσους",
+    "alias":"bluebell-poetry-el-gr",
+    "category_alias":"demonstrations-el-gr",
+    "language":"el-GR",
+    "text_source":"bluebell-poetry.html",
+    "hits":"17",
+    "metadesc":"Ένα ποίημα για τις καμπανούλες του δάσους από τον Τζον Κλερ (1793–1864)."
+},
+{
+    "state":1,
+    "title":"Καμπανούλες του δάσους",
+    "alias":"bluebells-el-gr",
+    "category_alias":"demonstrations-el-gr",
+    "language":"el-GR",
+    "text_source":"bluebells.html",
+    "hits":"17",
+    "metadesc":"Μια σύντομη περιγραφή της εμφάνισης, της εξάπλωσης και του κοινωνικού ρόλου των λουλουδιών καμπανούλα.",
+    "fields": {
+        "audio-el-gr":"{\"file\":\"files\/demodata\/heritage\/one-summer.mp3\"}",
+        "calendar-el-gr":"2024-04-01",
+        "checkboxes-el-gr":{"0":"1","1":"3"},
+        "color-el-gr":"#4e3ac2",
+        "document-el-gr":"{\"file\":\"files\/demodata\/heritage\/lorem-ipsum.txt\"}",
+        "editor-el-gr":"Οι καμπανούλες του δάσους αναπτύσσονται καλύτερα σε μερική σκιά, με υγρό, καλά αποστραγγιζόμενο έδαφος πλούσιο σε οργανική ύλη.",
+        "integer-el-gr":"5",
+        "list-items-el-gr":"3",
+        "images-list-el-gr":{"0":"bluebell-flower-blue-128.png","1":"bluebell-flower-pink-128.png"},
+        "media-el-gr":"{\"imagefile\":\"images\/demodata\/heritage\/bluebells-150.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/bluebells-150.jpg?width=150&height=150\",\"alt_text\":\"Woodland scene with carpet of bluebells.\"}",
+        "number-el-gr":"7.5",
+        "radio-el-gr":"perennial",
+        "sql-el-gr":"europe-el-gr",
+        "subform-field-locations-el-gr": {
+            "row0": {
+                    "demo-date-el-gr":"2026-05-12 14:27:17",
+                    "w3w-el-gr":"///camper.bandaged.slower (Dalkeith Country Park)",
+                    "rating-el-gr":"5"
+                },
+            "row1": {
+                "demo-date-el-gr":"2025-06-01 14:27:17",
+                "w3w-el-gr":"ne///vehicle.cubic.played (Roslin Glen)",
+                "rating-el-gr":"4"
+            }
+        },
+        "text-el-gr":"Hyacinthoides non-scripta",
+        "textarea-el-gr":"Οι καμπανούλες του δάσους είναι ένα είδος ανθοφόρων φυτών του γένους Hyacinthoides της οικογένειας Asparagaceae.",
+        "url-el-gr":"https://en.wikipedia.org/wiki/Hyacinthoides_non-scripta",
+        "user-el-gr":"playwright",
+        "usergrouplist-el-gr":{"0":"7","1":"5"},
+        "video-el-gr":"{\"file\":\"files\/demodata\/heritage\/badger-vs-fox-400-silent.mp4\", \"poster\":\"files\/demodata\/heritage\/badger-vs-fox-400.jpg#joomlaImage:\/\/local-files\/demodata\/heritage\/badger-vs-fox-400.jpg?width=400&height=226\"}"
+    },
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/bluebells-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/bluebells-200.jpg?width=200&height=200",
+        "image_intro_alt":"Ένα δασικό τοπίο με χαλιά από καμπανούλες του δάσους",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/bluebells-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/bluebells-400.jpg?width=400&height=400",
+        "image_fulltext_alt":"Ένα δασικό τοπίο με χαλιά από καμπανούλες του δάσους",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Μνημεία εγγεγραμμένα το 1978",
+    "alias":"sites-inscribed-in-1978-el-gr",
+    "category_alias":"demonstrations-el-gr",
+    "language":"el-GR",
+    "text_source":"sites-table-1978.html"
+},
+{
+    "state":2,
+    "title":"Λίβερπουλ – Ναυτική και Εμπορική Πόλη",
+    "alias":"liverpool-el-gr",
+    "category_alias":"europe-el-gr",
+    "language":"el-GR",
+    "text_source":"liverpool.html",
+    "metadesc":"Η περιοχή των αποβάθρων της πόλης του Λίβερπουλ",
+    "fields": {
+        "location-el-gr":"N53 24 24 W2 59 40",
+        "year-of-inscription-el-gr":"2004"
+    },
+    "tags": ["cultural-site-el-gr"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/liverpool-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/liverpool-200.jpg?width=200&height=123",
+        "image_intro_alt":"Η προκυμαία του Λίβερπουλ και το κτίριο Liver",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/liverpool-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/liverpool-400.jpg?width=400&height=246",
+        "image_fulltext_alt":"Η προκυμαία του Λίβερπουλ και το κτίριο Liver",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Όπερα του Σίδνεϊ",
+    "alias":"sydney-opera-house-el-gr",
+    "category_alias":"oceania-el-gr",
+    "language":"el-GR",
+    "text_source":"sydney-opera-house.html",
+    "fields": {
+        "location-el-gr":"S33 51 24 E151 12 55",
+        "year-of-inscription-el-gr":"2007"
+    },
+    "tags": ["cultural-site-el-gr"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/sydney-opera-house-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/sydney-opera-house-200.jpg?width=200&height=150",
+        "image_intro_alt":"Αεροφωτογραφία της Όπερας του Σίδνεϊ",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/sydney-opera-house-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/sydney-opera-house-400.jpg?width=400&height=300",
+        "image_fulltext_alt":"Αεροφωτογραφία της Όπερας του Σίδνεϊ",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Μεγάλος Κοραλλιογενής Ύφαλος",
+    "alias":"great-barrier-reef-el-gr",
+    "category_alias":"oceania-el-gr",
+    "language":"el-GR",
+    "text_source":"great-barrier-reef.html",
+    "featured": "1",
+    "metadesc":"Μια σύντομη περιγραφή ενός τόπου αξιοσημείωτης ποικιλίας και ομορφιάς στη βορειοανατολική ακτή της Αυστραλίας",
+    "fields": {
+        "location-el-gr":"S18 17 10 E147 41 60",
+        "year-of-inscription-el-gr":"1981"
+    },
+    "tags": ["natural-site-el-gr"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/great-barrier-reef-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/great-barrier-reef-200.jpg?width=200&height=133",
+        "image_intro_alt":"Μια ομάδα κοραλλιών που σχηματίζουν υφάλους",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/great-barrier-reef-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/great-barrier-reef-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Μια ομάδα κοραλλιών που σχηματίζουν υφάλους",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Ακρόπολη των Αθηνών",
+    "alias":"acropolis-of-athens-el-gr",
+    "category_alias":"europe-el-gr",
+    "language":"el-GR",
+    "text_source":"acropolis-of-athens.html",
+    "metadesc":"Μια περιγραφή των παγκόσμιων συμβόλων του κλασικού πνεύματος και πολιτισμού.",
+    "fields": {
+        "location-el-gr":" N37 58 15.132 E23 43 34.248 ",
+        "year-of-inscription-el-gr":"1987"
+    },
+    "tags": ["cultural-site-el-gr"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/acropolis-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/acropolis-200.jpg?width=200&height=133",
+        "image_intro_alt":"Ερείπια χτισμένα αρχικά σε έναν επιβλητικό επίπεδο λόφο",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/acropolis-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/acropolis-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Ερείπια χτισμένα αρχικά σε έναν επιβλητικό επίπεδο λόφο",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Ταζ Μαχάλ",
+    "alias":"taj-mahal-el-gr",
+    "category_alias":"asia-el-gr",
+    "language":"el-GR",
+    "featured": "1",
+    "text_source":"taj-mahal.html",
+    "metadesc":"Ένα τεράστιο μαυσωλείο από λευκό μάρμαρο...",
+    "fields": {
+        "location-el-gr":"N27 10 27.012 E78 2 31.992",
+        "year-of-inscription-el-gr":"1983"
+    },
+    "tags": ["cultural-site-el-gr"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/taj-mahal-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/taj-mahal-200.jpg?width=200&height=200",
+        "image_intro_alt":"Η εντυπωσιακή προσέγγιση σε ένα πολυτελές παλάτι",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/taj-mahal-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/taj-mahal-400.jpg?width=400&height=400",
+        "image_fulltext_alt":"Η εντυπωσιακή προσέγγιση σε ένα πολυτελές παλάτι",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Σινικό Τείχος της Κίνας",
+    "alias":"great-wall-of-china-el-gr",
+    "category_alias":"asia-el-gr",
+    "language":"el-GR",
+    "text_source":"great-wall-of-china.html",
+    "metadesc":"Μια εισαγωγή σε μια τεράστια αμυντική στρατιωτική κατασκευή.",
+    "fields": {
+        "location-el-gr":"",
+        "year-of-inscription-el-gr":"1987"
+    },
+    "tags": ["cultural-site-el-gr"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/great-wall-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/great-wall-200.jpg?width=200&height=279",
+        "image_intro_alt":"Ένα τμήμα του μεγάλου τείχους, χτισμένο από πέτρα σε λοφώδες έδαφος",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/great-wall-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/great-wall-400.jpg?width=400&height=558",
+        "image_fulltext_alt":"Ένα τμήμα του μεγάλου τείχους, χτισμένο από πέτρα σε λοφώδες έδαφος",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Νησιά Γκαλαπάγκος",
+    "alias":"galapagos-islands-el-gr",
+    "category_alias":"americas-el-gr",
+    "language":"el-GR",
+    "text_source":"galapagos-islands.html",
+    "metadesc":"Τα 19 νησιά και το γύρω θαλάσσιο καταφύγιο έχουν χαρακτηριστεί <em>μοναδικό ζωντανό μουσείο και έκθεση της εξέλιξης</em>.",
+    "fields": {
+        "location-el-gr":"N0 41 23.496 W90 30 4.748",
+        "year-of-inscription-el-gr":"2001"
+    },
+    "tags": ["natural-site-el-gr", "volcanic-site-el-gr", "wildlife-site-el-gr"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/galapagos-2-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/galapagos-2-200.jpg?width=200&height=133",
+        "image_intro_alt":"Γιγάντιες χελώνες μοναδικές στα Γκαλαπάγκος",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/galapagos-2-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/galapagos-2-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Γιγάντιες χελώνες μοναδικές στα Γκαλαπάγκος",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Μάτσου Πίτσου",
+    "alias":"machu-picchu-el-gr",
+    "category_alias":"americas-el-gr",
+    "language":"el-GR",
+    "featured": "1",
+    "text_source":"machu-picchu.html",
+    "metadesc":"Μια σύντομη περιγραφή αυτού του τόπου, που βρίσκεται σε υψόμετρο 2.430 μ. πάνω από την επιφάνεια της θάλασσας, στη μέση ενός τροπικού ορεινού δάσους.",
+    "fields": {
+        "location-el-gr":"S13 11 5.762 W72 32 0.395",
+        "year-of-inscription-el-gr":"1983"
+    },
+    "tags": ["cultural-site-el-gr"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/machu-picchu-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/machu-picchu-200.jpg?width=200&height=150",
+        "image_intro_alt":"Κλασική θέα των ερειπίων στην κορυφή του λόφου",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/machu-picchu-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/machu-picchu-400.jpg?width=400&height=300",
+        "image_fulltext_alt":"Κλασική θέα των ερειπίων στην κορυφή του λόφου",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Το Μονοπάτι του Γίγαντα",
+    "alias":"giants-causeway-el-gr",
+    "category_alias":"europe-el-gr",
+    "language":"el-GR",
+    "text_source":"giants-causeway.html",
+    "featured": "1",
+    "metadesc":"Εξερευνήστε τους βασαλτικούς γκρεμούς κατά μήκος των ακτών, στην άκρη του οροπεδίου του Άντριμ στη Βόρεια Ιρλανδία",
+    "fields": {
+        "location-el-gr":"N55 14 27 W6 30 42",
+        "year-of-inscription-el-gr":"1986"
+    },
+    "tags": ["natural-site-el-gr", "volcanic-site-el-gr"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/giants-causeway-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/giants-causeway-200.jpg?width=200&height=143",
+        "image_intro_alt":"Στήλες βασάλτη που σχηματίστηκαν σε ένα παχύ οριζόντιο στρώμα μάγματος",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/giants-causeway-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/giants-causeway-400.jpg?width=400&height=286",
+        "image_fulltext_alt":"Στήλες βασάλτη που σχηματίστηκαν σε ένα παχύ οριζόντιο στρώμα μάγματος",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Πυραμίδες της Γκίζας",
+    "alias":"pyramids-of-giza-el-gr",
+    "category_alias":"africa-el-gr",
+    "language":"el-GR",
+    "featured": "0",
+    "text_source":"pyramids-of-giza.html",
+    "metadesc":"Θαυμάστε τα εξαιρετικά ταφικά μνημεία του Αρχαίου Βασιλείου της Αιγύπτου.",
+    "fields": {
+        "location-el-gr":"",
+        "year-of-inscription-el-gr":"1979"
+    },
+    "tags": ["cultural-site-el-gr"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/giza-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/giza-200.jpg?width=200&height=133",
+        "image_intro_alt":"Η Σφίγγα με την Πυραμίδα της Γκίζας στο βάθος",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/giza-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/giza-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Η Σφίγγα με την Πυραμίδα της Γκίζας στο βάθος",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Εθνικό Πάρκο Σερενγκέτι",
+    "alias":"serengeti-national-park-el-gr",
+    "category_alias":"africa-el-gr",
+    "language":"el-GR",
+    "text_source":"serengeti-national-park.html",
+    "metadesc":"Εξερευνήστε τις απέραντες πεδιάδες του Σερενγκέτι και παρακολουθήστε την ετήσια μετανάστευση τεράστιων κοπαδιών φυτοφάγων, τα οποία ακολουθούν οι θηρευτές τους.",
+    "fields": {
+        "location-el-gr":"S2 44 24 E34 51 32.4",
+        "year-of-inscription-el-gr":"1981"
+    },
+    "tags": ["natural-site-el-gr", "wildlife-site-el-gr"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/serengeti-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/serengeti-200.jpg?width=200&height=133",
+        "image_intro_alt":"Ελέφαντες και ζέβρες",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/serengeti-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/serengeti-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Ελέφαντες και ζέβρες",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Περιοχή Διατήρησης Νγκορονγκόρο",
+    "alias":"ngorongoro-conservation-area-el-gr",
+    "category_alias":"africa-el-gr",
+    "language":"el-GR",
+    "text_source":"ngorongoro-conservation-area.html",
+    "featured": "1",
+    "metadesc":"Απέραντες εκτάσεις ορεινών πεδιάδων, σαβάνας, δασωμένων εκτάσεων και δασών, όπου η άγρια ζωή συνυπάρχει με ημινομαδικούς Μασάι κτηνοτρόφους.",
+    "fields": {
+        "location-el-gr":"S S3 11 13.992 E35 32 26.988",
+        "year-of-inscription-el-gr":"1979"
+    },
+    "tags": ["natural-site-el-gr", "volcanic-site-el-gr", "wildlife-site-el-gr"],
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/ngorongoro-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/ngorongoro-200.jpg?width=200&height=133",
+        "image_intro_alt":"Ζώα περιπλανώνται στον πυθμένα του κρατήρα, με το τοίχωμα του κρατήρα στο βάθος",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/ngorongoro-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/ngorongoro-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Ζώα περιπλανώνται στον πυθμένα του κρατήρα, με το τοίχωμα του κρατήρα στο βάθος",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+},
+{
+    "state":1,
+    "title":"Σχετικά με τα Μνημεία της UNESCO",
+    "alias":"about-unesco-sites-el-gr",
+    "category_alias":"about-unesco-el-gr",
+    "language":"el-GR",
+    "text_source":"about-unesco-sites.html",
+    "hits":"135",
+    "metadesc":"Μια σύντομη εισαγωγή στα Μνημεία Παγκόσμιας Κληρονομιάς της UNESCO.",
+    "images": {
+        "image_intro":"images\/demodata\/heritage\/serengeti-200.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/serengeti-200.jpg?width=200&height=133",
+        "image_intro_alt":"Ελέφαντες και ζέβρες",
+        "float_intro":"",
+        "image_intro_caption":"",
+        "image_fulltext":"images\/demodata\/heritage\/serengeti-400.jpg#joomlaImage:\/\/local-images\/demodata\/heritage\/serengeti-400.jpg?width=400&height=267",
+        "image_fulltext_alt":"Ελέφαντες και ζέβρες",
+        "float_fulltext":"float-end ms-3",
+        "image_fulltext_caption":""
+    }
+}]

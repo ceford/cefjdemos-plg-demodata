@@ -1,0 +1,18 @@
+[{
+    "id":"0",
+    "title":"Μνημεία Κληρονομιάς",
+    "description":"Το μενού των Μνημείων Κληρονομιάς",
+    "menutype":"heritage-sites-el-gr"
+},
+{
+    "id":"0",
+    "title":"Επιδείξεις",
+    "description":"Μενού για διάφορες επιδείξεις του Joomla",
+    "menutype":"demonstrations-el-gr"
+},
+{
+    "id":"0",
+    "title":"Δέντρο μενού",
+    "description":"Επίδειξη ενός μόνιμα ανοιχτού δέντρου μενού",
+    "menutype":"menu-tree-el-gr"
+}]
